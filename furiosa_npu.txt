@@ -1,0 +1,12 @@
+wsl -d 
+
+ssh -i .ssh/id_rsa_12 -p 37120 root@eval2.nxt.furiosa.ai
+
+
+furiosa-smi info
+watch -n 1 furiosa-smi status
+
+cpu
+lscpu
+메모리
+free -h
